@@ -1,0 +1,9 @@
+﻿{
+    "version":  "0.1.0",
+    "name":  "@ldesign/utils",
+    "types":  "dist/index.d.ts",
+    "description":  "Utility functions for ldesign",
+    "author":  "poly1603",
+    "license":  "MIT",
+    "main":  "dist/index.js"
+}
